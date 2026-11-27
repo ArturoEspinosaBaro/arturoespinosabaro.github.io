@@ -6,9 +6,9 @@ pubs:
 
     - title:   "On properties of Effective Topological Complexity and Effective Lusternik-Schnirelmann Category"
       author:  "with [Zbigniew Błaszczyk](https://www.researchgate.net/profile/Zbigniew-Blaszczyk) and [Antonio Viruel](https://sites.google.com/view/antonio-viruel/p%C3%A1gina-principal)."
-      journal: "**Proceedings of the Royal Society of Edinburgh Section A: Mathematics** (online)."
+      journal: "**Proceedings of the Royal Society of Edinburgh Section A: Mathematics** 156 Issue 6 2549-2584."
       abstract: "The notion of effective topological complexity, introduced by Błaszczyk and Kaluba, deals with using group actions in the configuration space in order to reduce the complexity of the motion planning algorithm. In this article we focus on studying several properties of such notion of topological complexity. We introduce a notion of effective LS-category which mimics the behaviour the usual LS-cat has in the non-effective setting. We use it to investigate the relationship between these effective invariants and the orbit map with respect of the group action, and we give numerous examples. Additionally, we investigate non-vanishing criteria based on a cohomological dimension bound of the saturated diagonal."
-      year:    "2025"
+      year:    "2026"
       url:     "https://doi.org/10.1017/prm.2024.112"
       doi:     "https://doi.org/10.1017/prm.2024.112"
       arXiv:   "https://arxiv.org/abs/2402.18524"
